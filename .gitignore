@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test / tool caches
+.pytest_cache/
+
+# Assessment document & local planning/study notes (do not commit)
+*.pdf
+PLAN.md
+DAY2_PLAN.md
+DAY3_PLAN.md
+EXPLAINED.md
+CODEBASE_DEEP_DIVE.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
